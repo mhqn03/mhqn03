@@ -28,6 +28,33 @@
     <source media="(prefers-color-scheme: dark)" srcset="./assets/icons/grok-dark.svg" />
     <img src="./assets/icons/grok-light.svg" height="30" width="30" alt="Grok" title="Grok" />
   </picture>
+  <br /><br />
+  <img src="./assets/icons/vscode-color.svg" height="30" width="30" alt="VS Code" title="VS Code" />
+  &nbsp;&nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/icons/windsurf-dark.svg" />
+    <img src="./assets/icons/windsurf-light.svg" height="30" width="30" alt="Windsurf" title="Windsurf" />
+  </picture>
+  &nbsp;&nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/icons/zed-dark.svg" />
+    <img src="./assets/icons/zed-light.svg" height="30" width="30" alt="Zed" title="Zed" />
+  </picture>
+  &nbsp;&nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/icons/cline-dark.svg" />
+    <img src="./assets/icons/cline-light.svg" height="30" width="30" alt="Cline" title="Cline" />
+  </picture>
+  &nbsp;&nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/icons/roocode-dark.svg" />
+    <img src="./assets/icons/roocode-light.svg" height="30" width="30" alt="Roo Code" title="Roo Code" />
+  </picture>
+  &nbsp;&nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/icons/githubcopilot-dark.svg" />
+    <img src="./assets/icons/githubcopilot-light.svg" height="30" width="30" alt="GitHub Copilot" title="GitHub Copilot" />
+  </picture>
 </div>
 
 ###

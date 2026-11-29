@@ -1,3 +1,3 @@
 # Profile assets
 
-Transparent Codex, Claude, Antigravity, Cursor and Grok icons. See [icons/README.md](icons/README.md) for sources, adaptations and licensing.
+Transparent AI tool, IDE and platform icons. See [icons/README.md](icons/README.md) for sources, adaptations and licensing.
